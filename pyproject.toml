@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civic-a11y-check"
+version = "0.1.0"
+description = "Dependency-free checks for civic accessibility and plain-language readiness."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Takaaki Yasumoto" }
+]
+keywords = [
+  "accessibility",
+  "civic-tech",
+  "plain-language",
+  "open-source",
+  "html",
+  "markdown"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: Text Processing :: Markup :: HTML"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/elefant-coder/civic-a11y-check"
+Issues = "https://github.com/elefant-coder/civic-a11y-check/issues"
+
+[project.scripts]
+civic-a11y-check = "civic_a11y_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
